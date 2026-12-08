@@ -129,7 +129,7 @@ footer{border-top:1px solid var(--bd);padding:22px 0;font:.65rem var(--mono);col
   </div>
   <div class="lab">Telecommunications &amp; Networks Engineering</div>
   <h1>NACHDA<br>NOUROUDDINE<i class="tx"></i></h1>
-  <p class="lead">Final-year engineering student at <b>ENSA Tétouan</b>. Solid training in <b>mobile networks, network protocols, RF planning (Atoll, NetSpot) and digital signal processing (DSP, GNU Radio)</b>, applied through simulation projects and coverage studies. Seeking a <b>PFE internship in mobile networks and telecommunications</b>.</p>
+  <p class="lead">Final-year engineering student at <b>ENSA Tétouan</b>. Solid training in <b>mobile networks, network protocols, RF planning (Atoll, NetSpot) and digital signal processing (DSP, GNU Radio)</b>, applied through simulation projects, coverage studies and the deployment of an experimental GSM network on a software-defined radio. Seeking a <b>PFE internship in mobile networks and telecommunications</b>.</p>
   <div class="btns">
     <a class="btn p" href="#projects">View projects</a>
     <a class="btn" href="CV_Nachda_Nourouddine.pdf" target="_blank" rel="noopener">Download CV</a>
@@ -156,7 +156,7 @@ footer{border-top:1px solid var(--bd);padding:22px 0;font:.65rem var(--mono);col
     </aside>
     <div>
       <p class="lead">I'm a final-year engineering student in Telecommunications &amp; Networks Systems, with a strong foundation in mobile networks, network protocols, radio planning and signal processing.</p>
-      <p>I put this training into practice through simulation projects (UMTS soft handover, M-QAM modem) and field studies (Wi-Fi coverage survey). I'm also interested in data analysis and machine learning applied to networks.</p>
+      <p>I put this training into practice through simulation projects (UMTS soft handover, M-QAM modem), field studies (Wi-Fi coverage survey) and a hands-on deployment: a private GSM network built with OpenBTS and a software-defined radio, with a radio measurement campaign. I'm also interested in data analysis and machine learning applied to networks.</p>
       <div class="ask">
         <svg viewBox="0 0 520 135" role="img" aria-label="A mobile terminal sends an internship request to a mobile network">
           <circle class="rg" cx="55" cy="65" r="30"/><circle class="rg" cx="55" cy="65" r="30" style="animation-delay:-1.5s"/>
@@ -242,6 +242,7 @@ footer{border-top:1px solid var(--bd);padding:22px 0;font:.65rem var(--mono);col
 
 <script>
 const P=[
+{t:"Private GSM network — OpenBTS & SDR",y:"2026–27",c:["Radio","Networking"],s:["OpenBTS","SDR (USRP B210)","Asterisk","Docker"],d:"Experimental GSM 900 cell built with OpenBTS, an Ettus USRP B210 and Asterisk (SIP), running in Docker on a VMware VM. Two handsets registered and voice calls set up between extensions. Radio measurement campaign (8 positions, 2 handsets, 16 records): RXLEV, SNR, FER and power control. Team of 4.",r:"FER up to 16.9 % · ρ(FER, UL signal) = −0.91",g:"OpenBTS-Private-GSM-Network",x:["Report","https://github.com/Nachda/OpenBTS-Private-GSM-Network/blob/main/docs/Projet_OpenBTS_rapport.pdf"]},
 {t:"UMTS/WCDMA soft handover simulation",y:"2026–27",c:["Radio"],s:["MATLAB","3GPP","COST231-Hata"],d:"MATLAB simulator of a mobile crossing 2 then 3 Node B: RSCP, Ec/No, Active Set, 3GPP events 1A–1D, correlated log-normal shadowing. Monte-Carlo study of TTT × hysteresis.",r:"Ping-pong ≈ 33 → ≈ 0.1 (2 Node B)",g:"umts-soft-handover-simulation"},
 {t:"Raased — AI agent for logistics corridors",y:"2026",c:["Radio","Data"],s:["CAMARA APIs","LangGraph","FastAPI","PostGIS"],d:"GSMA MENA hackathon. Autonomous agent turning mobile-network signals (congestion, location, QoS) into early warnings for freight. Role: Network Specialist, team of 5.",r:"Working prototype + demo video",g:"GSMA-Hackathon-Raased",x:["Demo","https://drive.google.com/file/d/1FL0WAf2mkQn1CItfC1QT11rns_4QfKw3/view"]},
 {t:"5G traffic prediction — Deep Learning",y:"2025–26",c:["Data","Radio"],s:["Python","TensorFlow","LSTM","Streamlit"],d:"Prediction of 5G throughput and packet counts over 1–10 s from 4M+ real packets; 23 models benchmarked, deployed in a Streamlit dashboard.",r:"Stacked generalization: +18.4 % vs other models",g:"Projet-Deep-Learning-5G-Trafic-Predicton-"},
@@ -255,13 +256,13 @@ const P=[
 ];
 const L=[
 ["Signal & Physical layer","what travels on the air",["FFT","FIR/IIR filters","M-QAM","GNU Radio","MATLAB"]],
-["Mobile & Radio","2G to 5G, RF planning",["2G/3G/4G/5G","UMTS/WCDMA","Handover","Atoll","NetSpot"]],
-["Networking","IP routing & IoT links",["TCP/IP","OSPF","EIGRP","VLANs","MQTT","LoRaWAN"]],
+["Mobile & Radio","2G to 5G, RF planning",["2G/3G/4G/5G","GSM","UMTS/WCDMA","Handover","SDR","OpenBTS","Atoll","NetSpot"]],
+["Networking","IP routing, VoIP & IoT links",["TCP/IP","OSPF","EIGRP","VLANs","Asterisk (SIP/VoIP)","MQTT","LoRaWAN"]],
 ["Embedded","devices at the edge",["ESP32","Raspberry Pi","Arduino","C/C++"]],
 ["Data & AI","learning from network data",["TensorFlow","Scikit-learn","XGBoost","Pandas","LSTM","Streamlit"]],
-["Software & Security","apps, APIs, protection",["Python","FastAPI","Flutter","Java","JWT","AES","RSA","Oracle SQL","SQLite","Git"]]
+["Software & Security","apps, APIs, protection",["Python","FastAPI","Flutter","Java","Docker","JWT","AES","RSA","Oracle SQL","SQLite","Git"]]
 ];
-const al={"2G/3G/4G/5G":"Radio","FIR/IIR filters":"FFT","UMTS/WCDMA":"UMTS","Handover":"UMTS","Raspberry Pi":"Raspberry"};
+const al={"2G/3G/4G/5G":"Radio","FIR/IIR filters":"FFT","UMTS/WCDMA":"UMTS","Handover":"UMTS","Raspberry Pi":"Raspberry","Asterisk (SIP/VoIP)":"Asterisk"};
 let cur="";const pg=document.getElementById("pg"),msg=document.createElement("span");msg.id="msg";
 function render(){const re=cur?new RegExp("\\b"+cur.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"i"):null;let n=0;
  pg.innerHTML=P.map((p,i)=>({p,i})).filter(({p})=>!re||re.test(p.c.concat(p.s,[p.t,p.d]).join(" "))).map(({p,i})=>{n++;return `<article class="card pj"><div class="ph2"><b>P-${String(P.length-i).padStart(2,"0")}</b><span>${p.y}</span><span>${p.c.join(" · ")}</span></div><div class="pb"><h3>${p.t}</h3><p>${p.d}</p>${p.l?`<ul style="margin-top:8px">${p.l.map(i=>`<li>${i}</li>`).join("")}</ul>`:""}${p.r?`<div class="res">${p.r}</div>`:""}<div class="chips">${p.s.map(x=>`<span class="chip">${x}</span>`).join("")}</div><div class="lk"><a href="https://github.com/Nachda/${p.g}" target="_blank" rel="noopener">GitHub →</a>${p.x?`<a href="${p.x[1]}" target="_blank" rel="noopener">${p.x[0]} →</a>`:""}</div></div></article>`}).join("");
