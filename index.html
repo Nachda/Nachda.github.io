@@ -156,7 +156,7 @@ footer{border-top:1px solid var(--bd);padding:22px 0;font:.65rem var(--mono);col
     </aside>
     <div>
       <p class="lead">I'm a final-year engineering student in Telecommunications &amp; Networks Systems, with a strong foundation in mobile networks, network protocols, radio planning and signal processing.</p>
-      <p>I put this training into practice through simulation projects (UMTS soft handover, M-QAM modem), field studies (Wi-Fi coverage survey) and a hands-on deployment: a private GSM network built with OpenBTS and a software-defined radio, with a radio measurement campaign. I'm also interested in data analysis and machine learning applied to networks.</p>
+      <p>I put this training into practice through simulation projects (UMTS soft handover, M-QAM modem), field studies (Wi-Fi coverage survey) and a hands-on deployment: a private GSM network built with OpenBTS and a software-defined radio, with a radio measurement campaign, and a VHF ground station to receive weather-satellite images (in progress). I'm also interested in data analysis and machine learning applied to networks.</p>
       <div class="ask">
         <svg viewBox="0 0 520 135" role="img" aria-label="A mobile terminal sends an internship request to a mobile network">
           <circle class="rg" cx="55" cy="65" r="30"/><circle class="rg" cx="55" cy="65" r="30" style="animation-delay:-1.5s"/>
@@ -182,8 +182,8 @@ footer{border-top:1px solid var(--bd);padding:22px 0;font:.65rem var(--mono);col
       <div class="chips"><span class="chip">Mobile Network Technologies</span><span class="chip">IP Routing &amp; Switching</span><span class="chip">Network Security</span><span class="chip">Digital Signal Processing</span><span class="chip">Digital Modulation</span><span class="chip">Machine &amp; Deep Learning</span><span class="chip">Oracle Databases</span></div>
     </div>
     <div class="card">
-      <h3>Certifications</h3><div class="meta">2025</div>
-      <ul><li><b>Cybersecurity Fundamentals</b> — IBM SkillsBuild</li><li><b>ML for Cybersecurity</b> — IBM Developer Skills</li></ul>
+      <h3>Certifications</h3><div class="meta">2025 – 2026</div>
+      <ul><li><b>Python Essentials 1</b> — Cisco Networking Academy / Python Institute (2026)</li><li><b>Cybersecurity Fundamentals</b> — IBM SkillsBuild (2025)</li><li><b>ML for Cybersecurity</b> — IBM Developer Skills (2025)</li></ul>
     </div>
   </div>
 </div></section>
@@ -242,6 +242,7 @@ footer{border-top:1px solid var(--bd);padding:22px 0;font:.65rem var(--mono);col
 
 <script>
 const P=[
+{t:"Meteor weather-satellite image reception",y:"2026–27 · ongoing",c:["Radio"],s:["SDR (USRP B210)","SatDump","VHF V-dipole"],d:"VHF ground station to receive signals from the Meteor weather satellites: V-dipole antenna, USRP B210 SDR and SatDump software. Signal processing and decoding to reconstruct the satellite images. Team project, work in progress."},
 {t:"Private GSM network — OpenBTS & SDR",y:"2026–27",c:["Radio","Networking"],s:["OpenBTS","SDR (USRP B210)","Asterisk","Docker"],d:"Experimental GSM 900 cell built with OpenBTS, an Ettus USRP B210 and Asterisk (SIP), running in Docker on a VMware VM. Two handsets registered and voice calls set up between extensions. Radio measurement campaign (8 positions, 2 handsets, 16 records): RXLEV, SNR, FER and power control. Team of 4.",r:"FER up to 16.9 % · ρ(FER, UL signal) = −0.91",g:"OpenBTS-Private-GSM-Network",x:["Report","https://github.com/Nachda/OpenBTS-Private-GSM-Network/blob/main/docs/Projet_OpenBTS_rapport.pdf"]},
 {t:"UMTS/WCDMA soft handover simulation",y:"2026–27",c:["Radio"],s:["MATLAB","3GPP","COST231-Hata"],d:"MATLAB simulator of a mobile crossing 2 then 3 Node B: RSCP, Ec/No, Active Set, 3GPP events 1A–1D, correlated log-normal shadowing. Monte-Carlo study of TTT × hysteresis.",r:"Ping-pong ≈ 33 → ≈ 0.1 (2 Node B)",g:"umts-soft-handover-simulation"},
 {t:"Raased — AI agent for logistics corridors",y:"2026",c:["Radio","Data"],s:["CAMARA APIs","LangGraph","FastAPI","PostGIS"],d:"GSMA MENA hackathon. Autonomous agent turning mobile-network signals (congestion, location, QoS) into early warnings for freight. Role: Network Specialist, team of 5.",r:"Working prototype + demo video",g:"GSMA-Hackathon-Raased",x:["Demo","https://drive.google.com/file/d/1FL0WAf2mkQn1CItfC1QT11rns_4QfKw3/view"]},
@@ -255,17 +256,17 @@ const P=[
 {t:"Marketing campaign response prediction",y:"2024–25",c:["Data"],s:["Python","Scikit-learn"],d:"Machine learning project on the “Marketing Campaign” dataset: predicting how customers respond to a campaign in order to improve targeting and increase the positive response rate.",l:["Identify the customer characteristics that influence the response","Clean and prepare the data (preprocessing, cleaning, normalisation) and run an exploratory data analysis (EDA)","Build and compare three models: logistic regression, Random Forest, decision tree","Evaluate with accuracy, precision, recall and F1-score, then select the best-performing model"],g:"Projet-Machine-Learning"}
 ];
 const L=[
-["Signal & Physical layer","what travels on the air",["FFT","FIR/IIR filters","M-QAM","GNU Radio","MATLAB"]],
-["Mobile & Radio","2G to 5G, RF planning",["2G/3G/4G/5G","GSM","UMTS/WCDMA","Handover","SDR","OpenBTS","Atoll","NetSpot"]],
+["Signal & Physical layer","what travels on the air",["FFT","FIR/IIR filters","M-QAM","SDR (USRP B210)","SatDump","GNU Radio","MATLAB"]],
+["Mobile & Radio","2G to 5G, RF planning",["2G/3G/4G/5G","GSM","UMTS/WCDMA","Handover","OpenBTS","Atoll","NetSpot"]],
 ["Networking","IP routing, VoIP & IoT links",["TCP/IP","OSPF","EIGRP","VLANs","Asterisk (SIP/VoIP)","MQTT","LoRaWAN"]],
 ["Embedded","devices at the edge",["ESP32","Raspberry Pi","Arduino","C/C++"]],
 ["Data & AI","learning from network data",["TensorFlow","Scikit-learn","XGBoost","Pandas","LSTM","Streamlit"]],
 ["Software & Security","apps, APIs, protection",["Python","FastAPI","Flutter","Java","Docker","JWT","AES","RSA","Oracle SQL","SQLite","Git"]]
 ];
-const al={"2G/3G/4G/5G":"Radio","FIR/IIR filters":"FFT","UMTS/WCDMA":"UMTS","Handover":"UMTS","Raspberry Pi":"Raspberry","Asterisk (SIP/VoIP)":"Asterisk"};
+const al={"2G/3G/4G/5G":"Radio","FIR/IIR filters":"FFT","UMTS/WCDMA":"UMTS","Handover":"UMTS","Raspberry Pi":"Raspberry","Asterisk (SIP/VoIP)":"Asterisk","SDR (USRP B210)":"SDR"};
 let cur="";const pg=document.getElementById("pg"),msg=document.createElement("span");msg.id="msg";
 function render(){const re=cur?new RegExp("\\b"+cur.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"i"):null;let n=0;
- pg.innerHTML=P.map((p,i)=>({p,i})).filter(({p})=>!re||re.test(p.c.concat(p.s,[p.t,p.d]).join(" "))).map(({p,i})=>{n++;return `<article class="card pj"><div class="ph2"><b>P-${String(P.length-i).padStart(2,"0")}</b><span>${p.y}</span><span>${p.c.join(" · ")}</span></div><div class="pb"><h3>${p.t}</h3><p>${p.d}</p>${p.l?`<ul style="margin-top:8px">${p.l.map(i=>`<li>${i}</li>`).join("")}</ul>`:""}${p.r?`<div class="res">${p.r}</div>`:""}<div class="chips">${p.s.map(x=>`<span class="chip">${x}</span>`).join("")}</div><div class="lk"><a href="https://github.com/Nachda/${p.g}" target="_blank" rel="noopener">GitHub →</a>${p.x?`<a href="${p.x[1]}" target="_blank" rel="noopener">${p.x[0]} →</a>`:""}</div></div></article>`}).join("");
+ pg.innerHTML=P.map((p,i)=>({p,i})).filter(({p})=>!re||re.test(p.c.concat(p.s,[p.t,p.d]).join(" "))).map(({p,i})=>{n++;return `<article class="card pj"><div class="ph2"><b>P-${String(P.length-i).padStart(2,"0")}</b><span>${p.y}</span><span>${p.c.join(" · ")}</span></div><div class="pb"><h3>${p.t}</h3><p>${p.d}</p>${p.l?`<ul style="margin-top:8px">${p.l.map(i=>`<li>${i}</li>`).join("")}</ul>`:""}${p.r?`<div class="res">${p.r}</div>`:""}<div class="chips">${p.s.map(x=>`<span class="chip">${x}</span>`).join("")}</div><div class="lk">${p.g?`<a href="https://github.com/Nachda/${p.g}" target="_blank" rel="noopener">GitHub →</a>`:""}${p.x?`<a href="${p.x[1]}" target="_blank" rel="noopener">${p.x[0]} →</a>`:""}</div></div></article>`}).join("");
  msg.textContent=`${n} / ${P.length} projects`;if(!n)pg.innerHTML=`<div class="card" style="grid-column:1/-1;text-align:center"><p>No project here uses “${cur}” yet — it comes from coursework and labs.</p></div>`;
  document.querySelectorAll("[data-q]").forEach(b=>b.classList.toggle("on",b.dataset.q===cur))}
 function pick(q,go){cur=(cur===q?"":q);render();if(go)document.getElementById("projects").scrollIntoView()}
